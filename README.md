@@ -9,7 +9,7 @@
   <p>
     <a href="https://github.com/cc3895-ccl"><img src="https://img.shields.io/badge/GitHub-cc3895-ccl-181717?style=flat-square&amp;logo=github" alt="GitHub" /></a>
     <img src="https://img.shields.io/badge/Followers-0-2ea44f?style=flat-square&amp;logo=github" alt="Followers" />
-    <img src="https://img.shields.io/badge/Repositories-0-0969da?style=flat-square&amp;logo=github" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-1-0969da?style=flat-square&amp;logo=github" alt="Repositories" />
     <img src="https://img.shields.io/badge/Joined-2026-12-20-8250df?style=flat-square" alt="Joined" />
   </p>
 
@@ -23,11 +23,13 @@
 
 | 公开仓库 | 获得 Star | 关注者 | 正在关注 |
 | :---: | :---: | :---: | :---: |
-| 0 | 0 | 0 | 0 |
+| 1 | 0 | 0 | 0 |
 
 ## 技术栈
 
-还没有公开代码仓库，第一个项目发布后会在这里自动统计语言分布。
+| 语言 | 占比 | 分布 |
+| --- | ---: | --- |
+| Python | 100.0% | `████████████████████` |
 
 ## 精选项目
 
